@@ -1,0 +1,155 @@
+/* ================= EXISTING CODE (UNCHANGED) ================= */
+
+body {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    font-family: Arial;
+}
+
+.card {
+    width: 400px;
+    margin: auto;
+    margin-top: 60px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+select, button, input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #007bff;
+    color: white;
+    border: none;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#result {
+    font-size: 20px;
+    margin-top: 10px;
+}
+
+/* ================= NEW PROFESSIONAL DESIGN ================= */
+
+/* 🔥 Global Font Upgrade */
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+}
+
+/* 🔥 Header */
+.header {
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.header p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* 🔥 Card Upgrade (Glass Effect) */
+.card {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* 🔥 Form Grid Layout */
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+}
+
+/* 🔥 Input Group */
+.input-group {
+    text-align: left;
+}
+
+.input-group label {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 3px;
+    display: block;
+}
+
+/* 🔥 Button Enhancement */
+.predict-btn {
+    background: linear-gradient(45deg, #007bff, #00c6ff);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.predict-btn:hover {
+    transform: scale(1.05);
+}
+
+/* 🔥 Result Box */
+#resultBox {
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    background: #f4f6f9;
+}
+
+/* 🔥 Chart Container */
+.chart-box {
+    margin-top: 20px;
+}
+
+/* 🔥 Upload Section */
+.upload-box {
+    margin-top: 10px;
+}
+
+/* 🔥 Output JSON */
+#output {
+    text-align: left;
+    background: #111;
+    color: #0f0;
+    padding: 10px;
+    border-radius: 8px;
+    max-height: 200px;
+    overflow-y: auto;
+    font-size: 12px;
+}
+
+/* 🔥 Footer */
+.footer {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    font-size: 12px;
+}
+
+/* 🔥 Smooth Animations */
+button, select {
+    transition: all 0.3s ease;
+}
+
+/* 🔥 Responsive */
+@media (max-width: 500px) {
+    .card {
+        width: 90%;
+    }
+}

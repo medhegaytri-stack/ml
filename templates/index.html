@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Predictor</title>
+
+    <!-- ✅ FIXED CSS CONNECTION -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- ✅ Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+
+    <!-- ✅ Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- ✅ Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<!-- 🔥 HEADER -->
+<div class="header">
+    <h1>🏦 Smart Loan Approval System</h1>
+    <p>AI-powered decision system using Machine Learning</p>
+</div>
+
+<div class="card">
+
+<h2>💰 Loan Approval Predictor</h2>
+
+<!-- 🔥 FORM -->
+<form id="form" class="form-grid">
+
+<!-- AGE -->
+<div class="input-group">
+<label><i class="fa fa-user"></i> Age</label>
+
+<!-- OLD -->
+<!--
+<select name="Age">
+<option>25</option>
+<option>30</option>
+<option>40</option>
+</select>
+-->
+
+<!-- NEW -->
+<input type="number" name="Age" placeholder="Enter Age" required>
+</div>
+
+<!-- INCOME -->
+<div class="input-group">
+<label><i class="fa fa-money-bill"></i> Income</label>
+
+<!-- OLD -->
+<!--
+<select name="income">
+<option>30000</option>
+<option>50000</option>
+<option>100000</option>
+</select>
+-->
+
+<!-- NEW -->
+<input type="number" name="income" placeholder="Enter Income" required>
+</div>
+
+<!-- SPENDING -->
+<div class="input-group">
+<label><i class="fa fa-chart-line"></i> Spending Score</label>
+
+<!-- OLD -->
+<!--
+<select name="spending">
+<option value="20">Low</option>
+<option value="50">Medium</option>
+<option value="80">High</option>
+</select>
+-->
+
+<!-- NEW -->
+<input type="number" name="spending" placeholder="0 - 100" required>
+</div>
+
+<!-- CREDIT -->
+<div class="input-group">
+<label><i class="fa fa-credit-card"></i> Credit Score</label>
+
+<!-- OLD -->
+<!--
+<select name="credit">
+<option value="500">Low</option>
+<option value="700">Medium</option>
+<option value="800">High</option>
+</select>
+-->
+
+<!-- NEW -->
+<input type="number" name="credit" placeholder="Enter Credit Score" required>
+</div>
+
+<!-- EXPERIENCE -->
+<div class="input-group">
+<label><i class="fa fa-briefcase"></i> Experience</label>
+
+<!-- OLD -->
+<!--
+<select name="experience">
+<option>1</option>
+<option>3</option>
+<option>5</option>
+</select>
+-->
+
+<!-- NEW -->
+<input type="number" name="experience" placeholder="Years of Experience" required>
+</div>
+
+<!-- LOAN -->
+<div class="input-group">
+<label><i class="fa fa-hand-holding-usd"></i> Loan Amount</label>
+
+<!-- OLD -->
+<!--
+<select name="loan_amount">
+<option>1000</option>
+<option>5000</option>
+<option>10000</option>
+</select>
+-->
+
+<!-- NEW -->
+<input type="number" name="loan_amount" placeholder="Enter Loan Amount" required>
+</div>
+
+<button type="submit" class="predict-btn">
+    <i class="fa fa-bolt"></i> Predict Loan Status
+</button>
+
+</form>
+
+<!-- 🔥 RESULT -->
+<div id="resultBox">
+<h3 id="result"></h3>
+</div>
+
+<!-- 🔥 CHART -->
+<div class="chart-box">
+<canvas id="chart"></canvas>
+</div>
+
+<hr>
+
+<!-- 🔥 CSV UPLOAD -->
+<h3>📁 Bulk Prediction (CSV Upload)</h3>
+
+<form id="uploadForm" enctype="multipart/form-data" class="upload-box">
+<input type="file" name="file">
+<button><i class="fa fa-upload"></i> Upload & Predict</button>
+</form>
+
+<!-- 🔥 OUTPUT -->
+<pre id="output"></pre>
+
+</div>
+
+<!-- 🔥 FOOTER -->
+<div class="footer">
+    <p>© 2026 Loan Prediction System | Built with Flask & ML</p>
+</div>
+
+<!-- ✅ FIXED JS CONNECTION -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
+<button onclick="predictLoan()">Predict Loan Status</button>
